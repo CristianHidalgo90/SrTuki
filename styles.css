@@ -2590,3 +2590,67 @@
 .indice-items.indice-items-columna {
   grid-template-columns: 1fr;
 }
+
+.enlace-personal.enlace-submenu {
+  padding-left: 28px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+.enlace-personal.enlace-submenu i { font-size: 14px; }
+.lista-resenas { display: grid; gap: 22px; }
+.resena-juego {
+  display: grid;
+  grid-template-columns: minmax(120px, 180px) minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  padding: 24px;
+  background: rgba(5, 15, 22, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 14px;
+}
+.resena-caratula { display: block; width: 100%; height: auto; border-radius: 6px; }
+.resena-plataforma { color: #aebdc4; font-size: 14px; }
+.resena-texto h2 { color: #5bc0eb; font-size: 22px; line-height: 1.3; margin: 6px 0 14px; }
+.resena-texto p { color: #d7d7d7; font-size: 16px; line-height: 1.75; margin: 0; }
+.resena-texto p + p { margin-top: 14px; }
+@media (max-width: 700px) {
+  .resena-juego { grid-template-columns: 1fr; gap: 18px; padding: 20px; }
+  .resena-caratula { width: auto; max-width: 100%; max-height: 260px; margin: 0 auto; }
+}
+
+.panel-derecho .redes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 10px;
+  justify-items: start;
+  max-width: 300px;
+  margin: 0 auto;
+}
+.panel-derecho .red-social { width: auto; min-width: 0; font-size: 14px; }
+.panel-derecho .red-social i { width: 23px; margin-right: 6px; font-size: 20px; }
+.panel-derecho .rrss { margin-top: 28px; }
+@media (min-width: 701px) and (max-width: 1250px) {
+  .panel-derecho {
+    grid-template-columns: minmax(210px, 1fr) minmax(230px, 1fr);
+    align-items: start;
+    row-gap: 18px;
+  }
+  .panel-derecho .enlaces { grid-column: 2; grid-row: 1; margin: 0; }
+  .panel-derecho .rrss { grid-column: 2; grid-row: 2; margin: 0; }
+}
+
+.resena-caratula-marco {
+  width: 100%;
+  aspect-ratio: 496 / 800;
+  overflow: hidden;
+  border-radius: 6px;
+}
+.resena-caratula-marco .resena-caratula {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+}
+@media (max-width: 700px) {
+  .resena-caratula-marco { width: 161.2px; max-width: 100%; margin: 0 auto; }
+}
