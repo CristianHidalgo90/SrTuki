@@ -2586,3 +2586,7 @@
   line-height: 1.4;
   color: #aebdc4;
 }
+
+.indice-items.indice-items-columna {
+  grid-template-columns: 1fr;
+}
