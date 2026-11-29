@@ -2577,3 +2577,12 @@
   margin-right: 7px;
   object-fit: contain;
 }
+
+.indice-item-detalles {
+  display: grid;
+  gap: 3px;
+  margin-top: 7px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #aebdc4;
+}

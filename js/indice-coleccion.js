@@ -6,7 +6,7 @@
     portatiles: "datos/indice-portatiles.json?v=20261027-3ds-fotos",
     consolas: "datos/indice-consolas.json?v=20261103-n64-pikachu",
     accesorios: "datos/indice-accesorios.json",
-    pokemonTcg: "datos/indice-pokemon-tcg.json?v=20261127-trading-card-games",
+    pokemonTcg: "datos/indice-pokemon-tcg.json?v=20261129-zeus",
     terminadosPlataforma: "datos/indice-terminados-plataforma.json",
     terminadosAnio: "datos/indice-terminados-anio.json"
   };
@@ -125,7 +125,8 @@
     return `
       <li class="indice-item">
         <span class="indice-item-nombre">
-        ${nombreConVideo || (item.imagen ? `<button type="button" class="indice-item-nombre indice-item-foto" data-foto="${escapar(item.imagen)}" aria-label="Ver foto de ${escapar(item.nombre)}">${escapar(item.nombre)} <i class="fa-solid fa-camera" aria-hidden="true"></i></button>` : `<span class="indice-item-nombre">${escapar(item.nombre)}</span>`)}
+        ${nombreConVideo || (item.imagen ? `<button type="button" class="indice-item-nombre indice-item-foto" data-foto="${escapar(item.imagen)}" aria-label="Ver foto de ${escapar(item.nombre)}">${item.numero ? `${item.numero}. ` : ""}${escapar(item.nombre)} <i class="fa-solid fa-camera" aria-hidden="true"></i></button>` : `<span class="indice-item-nombre">${escapar(item.nombre)}</span>`)}
+        ${item.codigo || item.ilustrador ? `<span class="indice-item-detalles">${item.codigo ? `<span>Edición: ${escapar(item.codigo)}</span>` : ""}${item.ilustrador ? `<span>Ilustrador: ${escapar(item.ilustrador)}</span>` : ""}</span>` : ""}
         ${(item.imagenes || []).map((ruta, indice) => `<button type="button" class="indice-item-foto" data-foto="${escapar(ruta)}" data-nombre="${escapar(item.nombre)} - foto ${indice + 2}" aria-label="Ver foto ${indice + 2} de ${escapar(item.nombre)}" style="margin-left: 6px;"><i class="fa-solid fa-camera" aria-hidden="true"></i> ${indice + 2}</button>`).join("")}
         </span>
         ${estadoJugado}
