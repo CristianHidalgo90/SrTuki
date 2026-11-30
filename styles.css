@@ -1824,7 +1824,7 @@
 
 .tcg-portada-ampliar {
   display: block;
-  width: min(100%, 360px);
+  width: min(100%, 420px);
   margin-inline: auto;
   padding: 0;
   border: 1px solid rgba(91, 192, 235, 0.2);
