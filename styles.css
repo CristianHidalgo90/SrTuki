@@ -2333,6 +2333,21 @@
 }
 
 /* Novedades de la portada */
+.page-index .portada-resena-enlace {
+  display: inline-block;
+  margin-top: 12px;
+  color: #53c8e9;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.page-index .portada-resena-enlace:hover,
+.page-index .portada-resena-enlace:focus-visible {
+  color: white;
+  text-decoration: underline;
+}
+
 .page-index .portada-novedades {
   display: grid;
   gap: 20px;
