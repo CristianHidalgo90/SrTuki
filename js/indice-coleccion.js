@@ -123,7 +123,7 @@
       : "";
 
     return `
-      <li class="indice-item">
+      <li class="indice-item${mostrarMiniatura && item.imagen ? " indice-item-con-miniatura" : ""}">
         <span class="indice-item-nombre">
         ${nombreConVideo || (item.imagen ? `<button type="button" class="indice-item-nombre indice-item-foto" data-foto="${escapar(item.imagen)}" aria-label="Ver foto de ${escapar(item.nombre)}">${item.numero ? `${item.numero}. ` : ""}${escapar(item.nombre)} <i class="fa-solid fa-camera" aria-hidden="true"></i></button>` : `<span class="indice-item-nombre">${escapar(item.nombre)}</span>`)}
         ${item.codigo || item.ilustrador || item.anio ? `<span class="indice-item-detalles">${item.codigo ? `<span>Edición: ${item.edicion ? `${escapar(item.edicion)} · ` : ""}${escapar(item.codigo)}</span>` : ""}${item.anio ? `<span>Año: ${escapar(item.anio)}</span>` : ""}${item.ilustrador ? `<span>Ilustrador: ${escapar(item.ilustrador)}</span>` : ""}</span>` : ""}
@@ -249,7 +249,7 @@
     let origen = null;
     let overflowAnterior = "";
 
-    document.getElementById("indiceResultados").addEventListener("click", (evento) => {
+    document.querySelector(".indice-panel").addEventListener("click", (evento) => {
       const boton = evento.target.closest("[data-foto]");
       if (!boton) return;
       origen = boton;

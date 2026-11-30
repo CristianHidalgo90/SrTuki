@@ -1822,12 +1822,31 @@
   text-align: center;
 }
 
+.tcg-portada-ampliar {
+  display: block;
+  width: min(100%, 360px);
+  margin-inline: auto;
+  padding: 0;
+  border: 1px solid rgba(91, 192, 235, 0.2);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #081820;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+  cursor: zoom-in;
+}
+
+.tcg-portada-ampliar:focus-visible {
+  outline: 2px solid #5bc0eb;
+  outline-offset: 4px;
+}
+
 .tcg-portada {
   display: block;
-  width: min(100%, 280px);
+  width: 100%;
   height: auto;
-  margin-inline: auto;
-  border-radius: 14px;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  object-position: center bottom;
 }
 
 .indice-titulo {
@@ -2612,6 +2631,13 @@
 
 .indice-items.indice-items-columna {
   grid-template-columns: 1fr;
+}
+
+.indice-item.indice-item-con-miniatura {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 64px;
+  align-items: center;
+  gap: 12px;
 }
 
 .indice-miniatura {
