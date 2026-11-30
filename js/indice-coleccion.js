@@ -5,8 +5,8 @@
     sobremesa: "datos/indice-sobremesa.json?v=20261119-quitar-gal-guardians",
     portatiles: "datos/indice-portatiles.json?v=20261027-3ds-fotos",
     consolas: "datos/indice-consolas.json?v=20261103-n64-pikachu",
-    accesorios: "datos/indice-accesorios.json?v=20261130-lego",
-    pokemonTcg: "datos/indice-pokemon-tcg.json?v=20261129-hoenn",
+    accesorios: "datos/indice-accesorios.json?v=20261130-tildes",
+    pokemonTcg: "datos/indice-pokemon-tcg.json?v=20261130-tildes",
     terminadosPlataforma: "datos/indice-terminados-plataforma.json",
     terminadosAnio: "datos/indice-terminados-anio.json"
   };
