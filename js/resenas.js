@@ -2,7 +2,7 @@
   document.querySelectorAll('.resenas-anio').forEach((grupo, indice) => {
     const lista = grupo.querySelector('.lista-resenas');
     if (!lista) return;
-    const adicionales = [...lista.querySelectorAll(':scope > .resena-juego')].slice(3);
+    const adicionales = [...lista.querySelectorAll(':scope > .resena-juego')].slice(2);
     if (!adicionales.length) return;
 
     lista.id ||= `resenas-lista-${indice + 1}`;
