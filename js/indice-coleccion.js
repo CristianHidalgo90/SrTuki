@@ -109,7 +109,7 @@
     ].some((valor) => normalizar(valor).includes(aguja));
   }
 
-  function renderItem(item) {
+  function renderItem(item, mostrarMiniatura = false) {
     const estadoJugado =
       typeof item.jugado === "boolean"
         ? `<span class="indice-item-estado ${item.jugado ? "si" : "no"}">Jugado: ${item.jugado ? "Sí" : "No"}</span>`
@@ -129,6 +129,7 @@
         ${item.codigo || item.ilustrador || item.anio ? `<span class="indice-item-detalles">${item.codigo ? `<span>Edición: ${item.edicion ? `${escapar(item.edicion)} · ` : ""}${escapar(item.codigo)}</span>` : ""}${item.anio ? `<span>Año: ${escapar(item.anio)}</span>` : ""}${item.ilustrador ? `<span>Ilustrador: ${escapar(item.ilustrador)}</span>` : ""}</span>` : ""}
         ${(item.imagenes || []).map((ruta, indice) => `<button type="button" class="indice-item-foto" data-foto="${escapar(ruta)}" data-nombre="${escapar(item.nombre)} - foto ${indice + 2}" aria-label="Ver foto ${indice + 2} de ${escapar(item.nombre)}" style="margin-left: 6px;"><i class="fa-solid fa-camera" aria-hidden="true"></i> ${indice + 2}</button>`).join("")}
         </span>
+        ${mostrarMiniatura && item.imagen ? `<button type="button" class="indice-item-foto indice-miniatura" data-foto="${escapar(item.imagen)}" data-nombre="${escapar(item.nombre)}${item.edicion ? ` - ${escapar(item.edicion)}` : ""}" aria-label="Ampliar ${escapar(item.nombre)}${item.edicion ? ` - ${escapar(item.edicion)}` : ""}"><img src="${escapar(item.imagen)}" alt="${escapar(item.nombre)}${item.edicion ? ` - ${escapar(item.edicion)}` : ""}" width="64" height="90" loading="lazy" decoding="async"></button>` : ""}
         ${estadoJugado}
       </li>
     `;
@@ -172,7 +173,7 @@
           ${esPokemonTcg || grupo.categoria === "Pokemon TCG" ? "" : `<span class="indice-grupo-cantidad">${items.length}</span>`}
         </summary>
         <ul class="indice-items${grupo.columnaUnica ? " indice-items-columna" : ""}">
-          ${items.length ? items.map(renderItem).join("") : '<li class="indice-item">Aún no hay cartas añadidas.</li>'}
+          ${items.length ? items.map((item) => renderItem(item, esPokemonTcg && grupo.grupo === "El Gran Zeus")).join("") : '<li class="indice-item">Aún no hay cartas añadidas.</li>'}
         </ul>
       </details>
     `;

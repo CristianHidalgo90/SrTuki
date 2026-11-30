@@ -1824,8 +1824,9 @@
 
 .tcg-portada {
   display: block;
-  width: 100%;
+  width: min(100%, 280px);
   height: auto;
+  margin-inline: auto;
   border-radius: 14px;
 }
 
@@ -2611,6 +2612,18 @@
 
 .indice-items.indice-items-columna {
   grid-template-columns: 1fr;
+}
+
+.indice-miniatura {
+  flex: 0 0 64px;
+}
+
+.indice-miniatura img {
+  display: block;
+  width: 64px;
+  height: 90px;
+  object-fit: contain;
+  border-radius: 4px;
 }
 
 .enlace-personal.enlace-submenu {
