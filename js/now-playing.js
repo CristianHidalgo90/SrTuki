@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
   titulo: "Kirby Air Riders",
   enlace: "https://www.nintendo.com/us/store/products/kirby-air-riders-switch-2/",
-  imagen: "imagenes/now-playing/kirby-air-riders.jpg"
+  imagen: "imagenes/now-playing/kirby-air-riders.png"
 };
 
 function renderNowPlaying() {
