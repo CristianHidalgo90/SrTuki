@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
-  titulo: "Pokémon Pinball: Rubí y Zafiro",
-  enlace: "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball:_Ruby_%26_Sapphire",
-  imagen: "imagenes/now-playing/pokemon-pinball-rubi-zafiro.png"
+  titulo: "Kirby Air Riders",
+  enlace: "https://www.nintendo.com/us/store/products/kirby-air-riders-switch-2/",
+  imagen: "imagenes/now-playing/kirby-air-riders.jpg"
 };
 
 function renderNowPlaying() {
