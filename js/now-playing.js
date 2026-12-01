@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
-  titulo: "Muramasa: The Demon Blade",
-  enlace: "https://en.wikipedia.org/wiki/Muramasa:_The_Demon_Blade",
-  imagen: "imagenes/now-playing/muramasa-the-demon-blade.jpg"
+  titulo: "Pokémon Pinball: Rubí y Zafiro",
+  enlace: "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball:_Ruby_%26_Sapphire",
+  imagen: "imagenes/now-playing/pokemon-pinball-rubi-zafiro.png"
 };
 
 function renderNowPlaying() {
