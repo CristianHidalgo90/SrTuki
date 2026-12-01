@@ -359,7 +359,8 @@
 
       orden.forEach((i) => {
         const numero = String(i).padStart(2, "0");
-        const ruta = `imagenes/terminados/${anio}/${anio}-${numero}.jpeg`;
+        const version = anio === 2026 && i === 44 ? "?v=20261201-muramasa" : "";
+        const ruta = `imagenes/terminados/${anio}/${anio}-${numero}.jpeg${version}`;
 
         const boton = document.createElement("button");
         boton.type = "button";
