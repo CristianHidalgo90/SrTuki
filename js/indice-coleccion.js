@@ -1,11 +1,11 @@
 (() => {
   const esPokemonTcg = document.body.dataset.indice === "pokemon-tcg";
   const rutas = {
-    meta: "datos/indice-meta.json?v=20261119-quitar-gal-guardians",
-    sobremesa: "datos/indice-sobremesa.json?v=20261119-quitar-gal-guardians",
+    meta: "datos/indice-meta.json?v=20261201-kirby-samus",
+    sobremesa: "datos/indice-sobremesa.json?v=20261201-kirby-samus",
     portatiles: "datos/indice-portatiles.json?v=20261027-3ds-fotos",
     consolas: "datos/indice-consolas.json?v=20261103-n64-pikachu",
-    accesorios: "datos/indice-accesorios.json?v=20261130-tildes",
+    accesorios: "datos/indice-accesorios.json?v=20261201-kirby-samus",
     pokemonTcg: "datos/indice-pokemon-tcg.json?v=20261130-tildes",
     terminadosPlataforma: "datos/indice-terminados-plataforma.json",
     terminadosAnio: "datos/indice-terminados-anio.json"
