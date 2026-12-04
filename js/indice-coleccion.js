@@ -1,8 +1,8 @@
 (() => {
   const esPokemonTcg = document.body.dataset.indice === "pokemon-tcg";
   const rutas = {
-    meta: "datos/indice-meta.json?v=20261201-kirby-samus",
-    sobremesa: "datos/indice-sobremesa.json?v=20261201-kirby-samus",
+    meta: "datos/indice-meta.json?v=20261204-raidou-rebirth",
+    sobremesa: "datos/indice-sobremesa.json?v=20261204-raidou-rebirth",
     portatiles: "datos/indice-portatiles.json?v=20261027-3ds-fotos",
     consolas: "datos/indice-consolas.json?v=20261103-n64-pikachu",
     accesorios: "datos/indice-accesorios.json?v=20261201-kirby-samus",
