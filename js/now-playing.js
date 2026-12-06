@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
   titulo: "The Last Faith",
   enlace: "https://www.nintendo.com/us/store/products/the-last-faith-switch/",
-  imagen: "imagenes/now-playing/the-last-faith.jpg"
+  imagen: "imagenes/now-playing/the-last-faith.png"
 };
 
 function renderNowPlaying() {
