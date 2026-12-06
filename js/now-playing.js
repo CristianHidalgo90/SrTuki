@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
-  titulo: "Kirby Air Riders",
-  enlace: "https://www.nintendo.com/us/store/products/kirby-air-riders-switch-2/",
-  imagen: "imagenes/now-playing/kirby-air-riders.png?v=20261201-vertical"
+  titulo: "The Last Faith",
+  enlace: "https://www.nintendo.com/us/store/products/the-last-faith-switch/",
+  imagen: "imagenes/now-playing/the-last-faith.jpg"
 };
 
 function renderNowPlaying() {
