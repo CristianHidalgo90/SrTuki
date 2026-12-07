@@ -6,7 +6,7 @@
     portatiles: "datos/indice-portatiles.json?v=20261027-3ds-fotos",
     consolas: "datos/indice-consolas.json?v=20261103-n64-pikachu",
     accesorios: "datos/indice-accesorios.json?v=20261201-kirby-samus",
-    pokemonTcg: "datos/indice-pokemon-tcg.json?v=20261130-tildes",
+    pokemonTcg: "datos/indice-pokemon-tcg.json?v=20261207-galar",
     terminadosPlataforma: "datos/indice-terminados-plataforma.json",
     terminadosAnio: "datos/indice-terminados-anio.json"
   };
