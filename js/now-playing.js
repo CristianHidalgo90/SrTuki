@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
-  titulo: "The Last Faith",
-  enlace: "https://www.nintendo.com/us/store/products/the-last-faith-switch/",
-  imagen: "imagenes/now-playing/the-last-faith.png"
+  titulo: "Hollow Knight: Silksong - Sea of Sorrow",
+  enlace: "https://www.teamcherry.com.au/blog/sos-release",
+  imagen: "imagenes/now-playing/silksong-sea-of-sorrow.jpg"
 };
 
 function renderNowPlaying() {
@@ -17,7 +17,7 @@ function renderNowPlaying() {
     <section class="now-playing panel-lateral" aria-label="Juego actual">
 
       <a
-        class="now-playing-imagen now-playing-vertical"
+        class="now-playing-imagen now-playing-horizontal"
         href="${enlace}"
         target="_blank"
         rel="noopener noreferrer"
