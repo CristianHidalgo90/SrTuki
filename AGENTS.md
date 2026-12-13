@@ -1,0 +1,11 @@
+# Mantenimiento de SrTuki.cl
+
+## Contador de juegos terminados
+
+- El usuario confirmó el 13 de diciembre de 2026 que el total actual es 495; ya incluye The Last Faith.
+- La fuente del contador visible es `stats.terminados` en `datos/indice-meta.json`.
+- Cada vez que el usuario indique que terminó un juego, incrementar ese total en uno junto con la actualización de último juego terminado y su reseña, cuando corresponda.
+- Añadir después una foto a la galería, corregir una reseña o volver a ejecutar la misma solicitud no debe incrementar el total otra vez.
+- Si el usuario da un nuevo total explícito, usar ese número como referencia vigente.
+- No recalcular este total a partir de las fotos, las reseñas o los listados históricos importados: esos listados tienen distinta cobertura.
+- Al modificar el total, actualizar la versión de caché de `meta` en `js/indice-coleccion.js` y la versión de ese script en `indice-coleccion.html` y `tcg/index.html` para que los visitantes vean el cambio.
