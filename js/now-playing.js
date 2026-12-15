@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
-  titulo: "Hollow Knight: Silksong - Sea of Sorrow",
-  enlace: "https://www.teamcherry.com.au/blog/sos-release",
-  imagen: "imagenes/now-playing/silksong-sea-of-sorrow.png"
+  titulo: "Super Smash Bros. Ultimate",
+  enlace: "https://www.nintendo.com/es-cl/store/products/super-smash-bros-ultimate-switch/",
+  imagen: "imagenes/now-playing/super-smash-bros-ultimate.jpg"
 };
 
 function renderNowPlaying() {
@@ -17,7 +17,7 @@ function renderNowPlaying() {
     <section class="now-playing panel-lateral" aria-label="Juego actual">
 
       <a
-        class="now-playing-imagen" style="aspect-ratio: 429 / 411"
+        class="now-playing-imagen now-playing-horizontal"
         href="${enlace}"
         target="_blank"
         rel="noopener noreferrer"
