@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
   titulo: "The Legend of Zelda: A Link to the Past",
   enlace: "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past",
-  imagen: "imagenes/coleccion/snes/the-legend-of-zelda-a-link-to-the-past.jpeg"
+  imagen: "imagenes/now-playing/zelda-a-link-to-the-past.png"
 };
 
 function renderNowPlaying() {
