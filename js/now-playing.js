@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
-  titulo: "Super Smash Bros. Ultimate",
-  enlace: "https://www.nintendo.com/es-cl/store/products/super-smash-bros-ultimate-switch/",
-  imagen: "imagenes/now-playing/super-smash-bros-ultimate.jpg"
+  titulo: "The Legend of Zelda: A Link to the Past",
+  enlace: "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past",
+  imagen: "imagenes/coleccion/snes/the-legend-of-zelda-a-link-to-the-past.jpeg"
 };
 
 function renderNowPlaying() {
