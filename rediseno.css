@@ -139,7 +139,7 @@ body[data-redesign] > .rd-header .rd-nav > a > .console-tcg-icon {display:block;
 @media(max-width:760px) {
  .rd-footer {display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; column-gap:20px; row-gap:25px;}
  .rd-footer nav {grid-column:1 / -1; grid-row:1; width:100%;}
- body[data-redesign] .rd-footer .ilustracion-inferior {position:static; grid-column:1; grid-row:2; justify-self:start; align-self:center; display:block; width:55px; margin:0;}
+ body[data-redesign] .rd-footer .ilustracion-inferior {position:static; z-index:0; grid-column:1; grid-row:2; justify-self:start; align-self:center; display:block; width:55px; margin:0;}
  .rd-footer .rd-top {grid-column:2; grid-row:2; justify-self:end; align-self:center; margin:0; text-align:right;}
 }
 
