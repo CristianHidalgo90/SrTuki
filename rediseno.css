@@ -158,3 +158,29 @@ body[data-redesign] > .rd-header .rd-nav > a > .console-tcg-icon {display:block;
  .rd-footer.has-mobile-team .console-team .pokemon {width:100%; max-width:34px; min-width:0;}
  .rd-footer.has-mobile-team .rd-top {grid-column:3; white-space:nowrap;}
 }
+
+/* Fade the photograph itself, including all four edges, without letterboxing. */
+.console-stage[data-kind=purchase] > img,
+.console-stage[data-kind=trainer] > img {
+ inset:auto 15px auto auto;
+ top:50%;
+ width:auto;
+ height:auto;
+ max-width:calc(70% - 30px);
+ max-height:calc(100% - 30px);
+ padding:0;
+ transform:translateY(-50%);
+ -webkit-mask-image:linear-gradient(to right,transparent,#000 18%,#000 86%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);
+ mask-image:linear-gradient(to right,transparent,#000 18%,#000 86%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);
+ -webkit-mask-composite:source-in;
+ mask-composite:intersect;
+}
+@media(max-width:760px) {
+ .console-stage[data-kind=purchase] > img,
+ .console-stage[data-kind=trainer] > img {
+  inset:10px auto auto 50%;
+  max-width:calc(100% - 20px);
+  max-height:62%;
+  transform:translateX(-50%);
+ }
+}
