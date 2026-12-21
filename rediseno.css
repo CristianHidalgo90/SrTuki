@@ -184,3 +184,6 @@ body[data-redesign] > .rd-header .rd-nav > a > .console-tcg-icon {display:block;
   transform:translateX(-50%);
  }
 }
+
+/* Let the collection introduction fill the panel; keep the date and database link on their own lines. */
+.page-coleccion[data-redesign] #contenido > .coleccion-descripcion:first-of-type {max-width:none;}
