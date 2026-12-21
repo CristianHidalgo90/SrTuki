@@ -24,7 +24,9 @@
       stage.setAttribute('aria-labelledby',buttons[index].id);
       document.getElementById('console-stage-label').textContent=slide.label;
       document.getElementById('console-stage-title').textContent=slide.title;
-      document.getElementById('console-stage-description').textContent=slide.text;
+      const description=document.getElementById('console-stage-description');
+      description.textContent=slide.text;
+      description.hidden=!slide.text;
       document.getElementById('console-current').textContent=String(index+1).padStart(2,'0');
       link.textContent=slide.action;link.href=slide.url;
       if(new URL(link.href).origin!==location.origin) {link.target='_blank';link.rel='noopener noreferrer';}else{link.removeAttribute('target');link.removeAttribute('rel');}
