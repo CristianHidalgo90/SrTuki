@@ -14,3 +14,10 @@
 
 - Usar siempre portadas oficiales de los juegos en Currently Playing. Nunca usar fotos de la colección.
 - Si el usuario adjunta una portada para este componente, usar esa imagen.
+
+## Tarjetas de entrenador
+
+- Ordenar las fotos por el primer lanzamiento de los juegos, de más antiguo a más reciente.
+- Pokémon GO debe permanecer siempre al final, aunque su lanzamiento sea anterior a otros juegos.
+- Se pueden agrupar los nombres de las versiones que comparten la misma pantalla.
+- Cada foto debe indicar su nombre mediante `data-nombre`; el visor debe mostrarlo tanto al abrir como al navegar con flechas.

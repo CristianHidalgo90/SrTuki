@@ -19,6 +19,8 @@
       const foto = fotos[posicion];
       imagen.src = foto.dataset.foto || foto.dataset.imagen;
       imagen.alt = foto.dataset.nombre || foto.querySelector('img')?.alt || 'Imagen ampliada';
+      const titulo = visor.querySelector('[data-visor-titulo]');
+      if (titulo) titulo.textContent = imagen.alt;
     }
 
     function crearFlecha(texto, etiqueta, paso, clase) {
