@@ -187,3 +187,10 @@ body[data-redesign] > .rd-header .rd-nav > a > .console-tcg-icon {display:block;
 
 /* Let the collection introduction fill the panel; keep the date and database link on their own lines. */
 .page-coleccion[data-redesign] #contenido > .coleccion-descripcion:first-of-type {max-width:none;}
+
+/* Photo position and horizontal touch navigation in the image viewers. */
+.visor-contador {position:fixed;top:calc(18px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:5003;padding:6px 12px;border:1px solid #ffffff25;border-radius:20px;background:#111923ed;color:#f6f8fa;font-size:12px;line-height:1.4;white-space:nowrap;pointer-events:none;}
+.visor-contador[hidden] {display:none;}
+.visor-navegable .visor-imagen {touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;}
+/* Reserve room for the social publications while their providers load. */
+.rd-feed .instagram-wrapper,.rd-feed .twitter-wrapper {min-height:420px;}

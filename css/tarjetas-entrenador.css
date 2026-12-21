@@ -25,3 +25,7 @@
   text-align:center;
   text-wrap:balance;
 }
+
+.page-tarjetas .tarjeta-entrenador {margin:0;min-width:0;}
+.page-tarjetas .tarjeta-entrenador-pie {display:flex;flex-direction:column;gap:4px;margin-top:10px;color:var(--text,#f6f8fa);font-size:14px;line-height:1.5;text-align:left;overflow-wrap:anywhere;}
+.page-tarjetas .tarjeta-entrenador-anio {color:var(--muted,#9aa5af);font-size:12px;}

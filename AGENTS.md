@@ -22,3 +22,10 @@
 - Pokémon GO debe permanecer siempre al final, aunque su lanzamiento sea anterior a otros juegos.
 - Se pueden agrupar los nombres de las versiones que comparten la misma pantalla.
 - Cada foto debe indicar su nombre mediante `data-nombre`; el visor debe mostrarlo tanto al abrir como al navegar con flechas.
+
+- Mostrar bajo cada tarjeta el nombre y el año de lanzamiento; usar intervalos cuando se agrupen versiones de distintos años.
+- Conservar la navegación táctil y el indicador de posición en los visores de fotos.
+
+## Publicaciones de redes
+
+- Cargar Instagram y X solo cuando sus publicaciones entren en pantalla mediante `js/redes-diferidas.js`. No volver a añadir sus scripts externos directamente al HTML de inicio.
