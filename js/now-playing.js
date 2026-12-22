@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
   "titulo": "Final Fantasy Resonance",
   "enlace": "https://www.square-enix.com/finalfantasyresonance/en_US/",
-  "imagen": "imagenes/now-playing/final-fantasy-resonance.jpg"
+  "imagen": "imagenes/now-playing/final-fantasy-resonance-portada.png"
 };
 
 function renderNowPlaying() {
