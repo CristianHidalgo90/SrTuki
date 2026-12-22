@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
-  "titulo": "Pokémon Pinball: Rubí y Zafiro",
-  "enlace": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball:_Ruby_%26_Sapphire",
-  "imagen": "imagenes/now-playing/pokemon-pinball-rubi-zafiro.png"
+  "titulo": "Final Fantasy Resonance",
+  "enlace": "https://www.square-enix.com/finalfantasyresonance/en_US/",
+  "imagen": "imagenes/now-playing/final-fantasy-resonance.jpg"
 };
 
 function renderNowPlaying() {
