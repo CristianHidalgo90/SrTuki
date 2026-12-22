@@ -19,16 +19,34 @@
     const stage=document.getElementById('console-stage'),image=document.getElementById('console-stage-image'),link=document.getElementById('console-stage-link');
     let currentIndex = 0;
     let advanceTimer;
+    let transitionId = 0;
+    let panelAnimation;
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
     function restartAdvance() {
       clearTimeout(advanceTimer);
       if (slides.length > 1) {
-        advanceTimer = setTimeout(() => select((currentIndex + 1) % slides.length), 5000);
+        advanceTimer = setTimeout(() => select((currentIndex + 1) % slides.length), 7000);
       }
     }
 
-    function select(index, focus=false) {
+    async function select(index, focus=false) {
       currentIndex = index;
+      restartAdvance();
+      const requestId = ++transitionId;
+      const opacity = getComputedStyle(stage).opacity;
+      panelAnimation?.cancel();
+      if (!reducedMotion.matches) {
+        panelAnimation = stage.animate([{ opacity }, { opacity: 0 }], {
+          duration: 200, easing: 'ease-in', fill: 'forwards'
+        });
+        try {
+          await panelAnimation.finished;
+        } catch {
+          return;
+        }
+      }
+      if (requestId !== transitionId) return;
       const slide=slides[index];
       buttons.forEach((button,i)=>{button.setAttribute('aria-selected',String(i===index));button.tabIndex=i===index?0:-1;});
       image.src=slide.image;image.alt=slide.title;stage.dataset.kind=slide.kind;
@@ -42,7 +60,18 @@
       link.textContent=slide.action;link.href=slide.url;
       if(new URL(link.href).origin!==location.origin) {link.target='_blank';link.rel='noopener noreferrer';}else{link.removeAttribute('target');link.removeAttribute('rel');}
       if(focus) {buttons[index].focus({preventScroll:true});buttons[index].scrollIntoView({block:'nearest',inline:'nearest',behavior:'auto'});}
-      restartAdvance();
+      if (!reducedMotion.matches) {
+        try {
+          await image.decode();
+        } catch {
+          // Mostrar también el texto si la imagen no se puede cargar.
+        }
+        if (requestId !== transitionId) return;
+        panelAnimation.cancel();
+        panelAnimation = stage.animate([{ opacity: 0 }, { opacity: 1 }], {
+          duration: 450, easing: 'ease-out'
+        });
+      }
     }
     buttons.forEach((button,i)=>{
       button.dataset.kind=slides[i].kind;
