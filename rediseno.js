@@ -17,7 +17,18 @@
   if(data) {
     const slides=JSON.parse(data.textContent), buttons=[...document.querySelectorAll('[data-slide]')];
     const stage=document.getElementById('console-stage'),image=document.getElementById('console-stage-image'),link=document.getElementById('console-stage-link');
+    let currentIndex = 0;
+    let advanceTimer;
+
+    function restartAdvance() {
+      clearTimeout(advanceTimer);
+      if (slides.length > 1) {
+        advanceTimer = setTimeout(() => select((currentIndex + 1) % slides.length), 5000);
+      }
+    }
+
     function select(index, focus=false) {
+      currentIndex = index;
       const slide=slides[index];
       buttons.forEach((button,i)=>{button.setAttribute('aria-selected',String(i===index));button.tabIndex=i===index?0:-1;});
       image.src=slide.image;image.alt=slide.title;stage.dataset.kind=slide.kind;
@@ -31,6 +42,7 @@
       link.textContent=slide.action;link.href=slide.url;
       if(new URL(link.href).origin!==location.origin) {link.target='_blank';link.rel='noopener noreferrer';}else{link.removeAttribute('target');link.removeAttribute('rel');}
       if(focus) {buttons[index].focus({preventScroll:true});buttons[index].scrollIntoView({block:'nearest',inline:'nearest',behavior:'auto'});}
+      restartAdvance();
     }
     buttons.forEach((button,i)=>{
       button.dataset.kind=slides[i].kind;
@@ -44,5 +56,6 @@
         if(next!==undefined){e.preventDefault();select(next,true);}
       });
     });
+    restartAdvance();
   }
 })();
