@@ -60,8 +60,17 @@
       if (!boton) return;
       const contenedor = grupo ? boton.closest(grupo) : document;
       if (!contenedor) return;
-      fotos = Array.from(contenedor.querySelectorAll(selector));
-      posicion = fotos.indexOf(boton);
+      const rutaSeleccionada = boton.dataset.foto || boton.dataset.imagen;
+      const rutasVistas = new Set();
+      fotos = Array.from(contenedor.querySelectorAll(selector)).filter(foto => {
+        const ruta = foto.dataset.foto || foto.dataset.imagen;
+        if (rutasVistas.has(ruta)) return false;
+        rutasVistas.add(ruta);
+        return true;
+      });
+      posicion = fotos.findIndex(foto =>
+        (foto.dataset.foto || foto.dataset.imagen) === rutaSeleccionada
+      );
       inicioGesto = null;
       anterior.hidden = siguiente.hidden = fotos.length < 2;
       actualizarContador();
