@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
-  "titulo": "Final Fantasy Resonance",
-  "enlace": "https://www.square-enix.com/finalfantasyresonance/en_US/",
-  "imagen": "imagenes/now-playing/final-fantasy-resonance.jpg"
+  "titulo": "Mario Kart World",
+  "enlace": "https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/",
+  "imagen": "imagenes/now-playing/mario-kart-world-oficial.jpg"
 };
 
 function renderNowPlaying() {
