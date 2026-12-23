@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
   "titulo": "Mario Kart World",
   "enlace": "https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/",
-  "imagen": "imagenes/now-playing/mario-kart-world-oficial.jpg"
+  "imagen": "imagenes/now-playing/mario-kart-world-adjunta.png"
 };
 
 function renderNowPlaying() {
