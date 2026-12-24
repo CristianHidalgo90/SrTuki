@@ -29,3 +29,10 @@
 ## Publicaciones de redes
 
 - Cargar Instagram y X solo cuando sus publicaciones entren en pantalla mediante `js/redes-diferidas.js`. No volver a añadir sus scripts externos directamente al HTML de inicio.
+
+## Imágenes de los juegos destacados
+
+- En cada cambio de «Jugando ahora» y de «Último juego terminado», buscar siempre dos imágenes reales del juego y de la versión concreta indicada por el usuario.
+- La tarjeta pequeña debe usar una carátula cuadrada, completa y bien encuadrada; el panel grande debe usar una imagen horizontal panorámica distinta. Evitar bordes blancos ajenos a la carátula y no deformar las imágenes.
+- En `index.html`, cada juego destacado debe tener `thumbnail` para la tarjeta y `image` para el panel grande dentro de `console-data`. Mantener también el `src` estático de la miniatura sincronizado.
+- `NOW_PLAYING.imagen` usa la carátula de la tarjeta. No reutilizar una carátula cuadrada como vista previa panorámica ni la panorámica como miniatura.

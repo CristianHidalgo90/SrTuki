@@ -75,6 +75,8 @@
     }
     buttons.forEach((button,i)=>{
       button.dataset.kind=slides[i].kind;
+      const thumbnail=button.querySelector('.console-tile-image img');
+      if (thumbnail && slides[i].thumbnail) thumbnail.src=slides[i].thumbnail;
       button.addEventListener('click',()=>select(i));
       button.addEventListener('keydown',e=>{
         let next;

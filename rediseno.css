@@ -194,3 +194,6 @@ body[data-redesign] > .rd-header .rd-nav > a > .console-tcg-icon {display:block;
 .visor-navegable .visor-imagen {touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;}
 /* Reserve room for the social publications while their providers load. */
 .rd-feed .instagram-wrapper,.rd-feed .twitter-wrapper {min-height:420px;}
+
+/* This square scan has white margins outside the original SNES box art. */
+.console-tile img[src$="zelda-a-link-to-the-past-cuadrada.jpg"] {padding:0;clip-path:inset(14% 0);}

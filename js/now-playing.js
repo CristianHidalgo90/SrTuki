@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
-  "titulo": "Mario Kart World",
-  "enlace": "https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/",
-  "imagen": "imagenes/now-playing/mario-kart-world-adjunta.png"
+  "titulo": "The Legend of Zelda: Link's Awakening (Game Boy)",
+  "enlace": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Link%27s_Awakening",
+  "imagen": "imagenes/now-playing/zelda-links-awakening-gb-cuadrada.jpg"
 };
 
 function renderNowPlaying() {
