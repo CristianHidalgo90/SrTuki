@@ -36,3 +36,7 @@
 - La tarjeta pequeña debe usar una carátula cuadrada, completa y bien encuadrada; el panel grande debe usar una imagen horizontal panorámica distinta. Evitar bordes blancos ajenos a la carátula y no deformar las imágenes.
 - En `index.html`, cada juego destacado debe tener `thumbnail` para la tarjeta y `image` para el panel grande dentro de `console-data`. Mantener también el `src` estático de la miniatura sincronizado.
 - `NOW_PLAYING.imagen` usa la carátula de la tarjeta. No reutilizar una carátula cuadrada como vista previa panorámica ni la panorámica como miniatura.
+
+## El Gran Zeus
+
+- Las «Fundas de El Gran Zeus» deben permanecer como primer elemento de la lista, antes de las cartas ordenadas por año. El año de las fundas está por confirmar; no asignarle una fecha sin verificar el diseño concreto.
