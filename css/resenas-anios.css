@@ -1,0 +1,18 @@
+/* Review years use the same collapsible layout as completed games. */
+.resenas-anio {margin:0 0 18px;border:1px solid var(--line,#ffffff20);border-radius:10px;background:#171c23;overflow:hidden;}
+.resenas-anio > summary {display:flex;align-items:center;gap:16px;padding:18px 20px;cursor:pointer;list-style:none;}
+.resenas-anio > summary::-webkit-details-marker {display:none;}
+.resenas-anio > summary h2 {margin:0;font-size:24px;line-height:1.25;color:var(--accent,#b7ee64);}
+.resenas-anio-cantidad {margin-left:auto;font-size:13px;color:var(--muted,#9aa5af);}
+.resenas-anio > summary > i {color:var(--muted,#9aa5af);font-size:13px;transition:transform .2s;}
+.resenas-anio[open] > summary > i {transform:rotate(180deg);}
+.resenas-anio[open] > summary {border-bottom:1px solid var(--line,#ffffff20);}
+.resenas-anio-contenido {padding:20px;}
+.resenas-vacio {margin:0;color:var(--muted,#9aa5af);font-size:15px;line-height:1.8;}
+.resena-juego {scroll-margin-top:24px;}
+@media(max-width:760px) {
+ .resenas-anio > summary {padding:16px;gap:12px;}
+ .resenas-anio > summary h2 {font-size:22px;}
+ .resenas-anio-contenido {padding:14px;}
+ .resenas-anio-cantidad {font-size:12px;}
+}

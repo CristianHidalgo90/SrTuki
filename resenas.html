@@ -39,6 +39,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   <link rel="stylesheet" href="styles.css?v=20261130-resenas-ver-mas">
 <link rel="stylesheet" href="rediseno.css?v=28-portadas-y-panoramicas">
+  <link rel="stylesheet" href="css/resenas-anios.css?v=20261227-anios-2027">
 </head>
 
 <body id="inicio" class="page-terminados page-resenas" data-redesign="true"><a class="rd-skip" href="#contenido">Saltar al contenido</a><header class="rd-header"><a class="rd-brand" href="index.html"><img src="imagenes/social/srtuki-icon.png" width="48" height="48" alt=""><span>Sr.Tuki</span></a><nav class="rd-nav" aria-label="Navegación principal"><a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Inicio</span></a><a href="coleccion.html"><i class="fa-solid fa-gamepad" aria-hidden="true"></i><span>Galería<br>Colección</span></a><a href="indice-coleccion.html"><i class="fa-solid fa-list" aria-hidden="true"></i><span>Índice<br>Colección</span></a><a href="terminados.html"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span>Juegos<br>Terminados</span></a><a href="resenas.html" aria-current="page"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i><span>Reseñas</span></a><a href="tcg/"><span class="console-tcg-icon" aria-hidden="true"></span><span>TCG</span></a><a href="tarjetas.html"><i class="fa-solid fa-id-card" aria-hidden="true"></i><span>Tarjetas<br>Entrenador</span></a></nav><span class="console-rail-note">Paguen el<br>dominio<br>cuando muera</span></header>
@@ -88,9 +89,17 @@
     <main id="contenido" class="contenido-central">
       <h1 class="terminados-titulo">Reseñas de juegos terminados</h1>
       <p class="terminados-descripcion">Acá encontrarás algunas reseñas que he escrito de los juegos que he terminado recientemente</p>
-      <section class="resenas-anio" aria-labelledby="resenas-2026">
-        <h2 id="resenas-2026">2026</h2>
-        <div class="lista-resenas">
+      <details class="resenas-anio" open>
+        <summary><h2 id="resenas-2027">2027</h2><span class="resenas-anio-cantidad" data-resenas-cantidad>0 reseñas</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+        <div class="resenas-anio-contenido">
+          <p class="resenas-vacio">Aún no hay reseñas de juegos terminados en 2027.</p>
+          <div class="lista-resenas" id="resenas-lista-2027"></div>
+        </div>
+      </details>
+      <details class="resenas-anio">
+        <summary><h2 id="resenas-2026">2026</h2><span class="resenas-anio-cantidad" data-resenas-cantidad>35 reseñas</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></summary>
+        <div class="resenas-anio-contenido">
+        <div class="lista-resenas" id="resenas-lista-2026">
 <article class="resena-juego" id="the-legend-of-zelda-a-link-to-the-past">
   <img class="resena-caratula" src="imagenes/now-playing/zelda-a-link-to-the-past.png" alt="Carátula oficial de The Legend of Zelda: A Link to the Past para SNES" loading="lazy" decoding="async">
   <div class="resena-texto"><span class="resena-plataforma">Jugado en: SNES</span><h3>The Legend of Zelda: A Link to the Past</h3><p>Más que una reseña, escribiré lo que este juego significa para mí. Fue mi primer Zelda; con él aprendí mis primeras palabras en inglés, ya que me quedaba atrapado sin saber qué hacer muchas veces. Es una maravilla de juego, está en mi top 3 de SNES y es mi Zelda 2D favorito. Es de esos juegos que trascienden el tiempo: puedes jugarlo por primera vez hoy y, aun así, te va a encantar como si lo hubieras jugado en su lanzamiento, algo así como lo que pasa con Chrono Trigger.</p>
@@ -260,6 +269,8 @@
   <div class="resena-texto"><span class="resena-plataforma">Jugado en: Nintendo Switch</span><h3>NieR: Automata</h3><p>Un juego impecable, musicalmente impresionante, corre bastante aceptable para ser de la switch 1, mis únicas quejas son que es bastante corto y facilón</p></div>
 </article>
       </div>
+      </div>
+      </details>
     </main>
 
     <aside class="panel-derecho panel-lateral">
@@ -368,7 +379,7 @@
       });
     });
   </script>
-  <script src="js/resenas.js?v=20261130-dos-resenas" defer></script>
+  <script src="js/resenas.js?v=20261227-anios-2027" defer></script>
   <script src="js/portada.js?v=20261025" defer></script>
   <script src="js/now-playing.js?v=links-awakening-gameboy-v1" defer></script>
   <div class="volver-arriba-movil"><a href="#inicio"><span aria-hidden="true">↑</span> Volver arriba</a></div>
