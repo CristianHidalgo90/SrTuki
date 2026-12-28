@@ -1,7 +1,7 @@
 /* About page and the introduction link. */
 .console-introduction a.about-link {color:var(--accent);text-decoration:underline;text-underline-offset:3px;}
 .console-introduction a.about-link:hover {color:var(--text);}
-.about-main {max-width:1200px;margin:3px auto 0;}
+.about-main {max-width:1200px;margin:3px auto 35px;}
 .about-back {display:inline-flex;margin:0 0 20px;font-size:12px;text-decoration:none;color:var(--muted)!important;}
 .about-back:hover {color:var(--accent)!important;}
 .about-panel {padding:32px 36px;background:var(--panel);border:1px solid var(--line);border-radius:15px;}
@@ -11,7 +11,7 @@
 .about-text p {margin:0 0 22px;font-size:16px;line-height:1.9;color:#c0c8d0;}
 .about-text p:last-child {margin-bottom:0;}
 @media (max-width:760px) {
- .about-main {margin:0;}
+ .about-main {margin:0 0 25px;}
  .about-back {margin-bottom:16px;}
  .about-panel {padding:24px 20px;border-radius:10px;}
  .about-panel h1 {font-size:28px;margin-bottom:20px;}
