@@ -1,0 +1,34 @@
+VORAGEN — DEMO 0.1 | CAVERNA ALFA (G18 - música de portada)
+Versión de prueba para Windows 10/11 (64 bits)
+
+1. Extrae TODO el archivo ZIP en una carpeta.
+2. Abre VORAGEN.exe (no requiere instalar Godot).
+   Deja VORAGEN.pck junto al ejecutable.
+3. Elige INICIAR DEMO en la portada.
+
+CONTROLES
+WASD / flechas : dirigir el organismo
+SHIFT          : impulso
+E              : pulso neural (si lo has adquirido)
+ESC            : pausa / continuar
+ENTER          : iniciar / confirmar / reintentar
+R              : reintentar sector
+F10            : configurar audio
+Mando: stick izquierdo, gatillo derecho para impulso,
+        A mordida manual, X pulso, Start pausa/continuar.
+
+Absorbe biomasa y ADN, evoluciona y llega al Acorazado Abisal.
+Puedes reintentar sin esperar que termine la música de Game Over.
+
+COMENTARIOS DE PRUEBA (muy breves)
+- ¿Los controles te resultaron cómodos?
+- ¿Qué te pareció la dificultad y el ritmo?
+- ¿Qué te gustó más? ¿Qué mejorarías?
+- Si encuentras un error, indica dónde ocurrió y qué hacías.
+
+Esta es una demo de desarrollo, no un juego terminado.
+Ejecutable sin firma comercial. Si Windows muestra una advertencia de
+seguridad, verifica que el archivo provenga de quien te invitó.
+No desactives antivirus ni medidas de seguridad.
+
+Motor: Godot Engine 4.8, licencia MIT. Ver carpeta Licencias.
