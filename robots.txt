@@ -1,0 +1,19 @@
+# Keep link previews on the homepage only.
+# Search engines are unaffected by these bot-specific rules.
+User-agent: Twitterbot
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: LinkedInBot
+User-agent: TelegramBot
+User-agent: Discordbot
+User-agent: Slackbot-LinkExpanding
+User-agent: WhatsApp
+Disallow: /
+Allow: /$
+Allow: /?
+Allow: /index.html$
+Allow: /index.html?
+Allow: /imagenes/social/
+
+User-agent: *
+Disallow:
