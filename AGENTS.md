@@ -13,6 +13,7 @@
 
 ## Currently Playing
 
+- En el subtítulo de «Jugando ahora», indicar siempre la plataforma real en la que lo juega el usuario, en lugar de «Lo que estoy jugando actualmente». Si usa un port de la comunidad, describirlo como tal. Para Twilight Princess: «Jugando el port para New 3DS hecho por la comunidad». No inferir la plataforma a partir de la carátula elegida.
 - Usar siempre portadas oficiales de los juegos en Currently Playing. Nunca usar fotos de la colección.
 - Si el usuario adjunta una portada para este componente, usar esa imagen.
 
