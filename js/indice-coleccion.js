@@ -8,7 +8,7 @@
     accesorios: "datos/indice-accesorios.json?v=20261201-kirby-samus",
     pokemonTcg: "datos/indice-pokemon-tcg.json?v=20261226-fundas-zeus",
     terminadosPlataforma: "datos/indice-terminados-plataforma.json",
-    terminadosAnio: "datos/indice-terminados-anio.json"
+    terminadosAnio: "datos/indice-terminados-anio.json?v=20270101-links-awakening"
   };
 
   const estado = {

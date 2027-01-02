@@ -1,7 +1,7 @@
 const NOW_PLAYING = {
-  "titulo": "The Legend of Zelda: Link's Awakening (Game Boy)",
-  "enlace": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Link%27s_Awakening",
-  "imagen": "imagenes/now-playing/zelda-links-awakening-gb-cuadrada.jpg"
+  "titulo": "The Legend of Zelda: Twilight Princess",
+  "enlace": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Twilight_Princess",
+  "imagen": "imagenes/now-playing/zelda-twilight-princess-gamecube.jpg"
 };
 
 function renderNowPlaying() {
